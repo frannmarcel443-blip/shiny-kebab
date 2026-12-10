@@ -1,0 +1,9 @@
+Shiny SAE 5.EMS.01 - Kebabs a Toulouse
+
+1) Installer :  pip install -r requirements.txt
+2) Lancer    :  python app.py
+   (le navigateur s'ouvre sur http://127.0.0.1:8000)
+   Autre facon : python -m shiny run app.py
+
+Garder app.py et le dossier donnees/ ensemble.
+Internet necessaire (cartes Leaflet, fond Plan IGN, graphiques plotly).
