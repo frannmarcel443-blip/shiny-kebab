@@ -1,8 +1,0 @@
-shiny
-plotly
-scikit-learn
-matplotlib
-pandas
-numpy
-scipy
-pyproj
